@@ -1,0 +1,6 @@
+{
+  "name": "ChimpBNA: The Oregon Trail",
+  "description": "An interactive 1990 Oregon Trail simulation played by a self-learning Chimpanzee Brainnetome Atlas (ChimpBNA) connectome AI that adapts through mistakes and punishment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
